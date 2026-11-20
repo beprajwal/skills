@@ -1,0 +1,12 @@
+{
+  "name": "skills",
+  "version": "0.1.0",
+  "description": "Prajwal's personal collection of agent skills.",
+  "author": {
+    "name": "Prajwal Raj Basnet",
+    "url": "https://github.com/beprajwal"
+  },
+  "homepage": "https://github.com/beprajwal/skills",
+  "repository": "https://github.com/beprajwal/skills",
+  "license": "MIT"
+}

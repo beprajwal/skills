@@ -1,0 +1,17 @@
+{
+  "name": "beprajwal",
+  "owner": {
+    "name": "Prajwal Raj Basnet",
+    "url": "https://github.com/beprajwal"
+  },
+  "metadata": {
+    "description": "Personal agent skills by beprajwal."
+  },
+  "plugins": [
+    {
+      "name": "skills",
+      "source": "./",
+      "description": "Prajwal's personal collection of agent skills."
+    }
+  ]
+}
