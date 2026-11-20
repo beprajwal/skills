@@ -1,0 +1,31 @@
+.gitignore
+  s_8a26fb77c6ab2b::t_d5325fbbc8dff7 1-3
+scripts/new-skill.sh
+  s_8a26fb77c6ab2b::t_d5325fbbc8dff7 1-13
+README.md
+  s_8a26fb77c6ab2b::t_d5325fbbc8dff7 1-56
+.claude-plugin/plugin.json
+  s_8a26fb77c6ab2b::t_d5325fbbc8dff7 1-12
+.claude-plugin/marketplace.json
+  s_8a26fb77c6ab2b::t_d5325fbbc8dff7 1-17
+template/SKILL.md
+  s_8a26fb77c6ab2b::t_d5325fbbc8dff7 1-18
+LICENSE
+  s_8a26fb77c6ab2b::t_d5325fbbc8dff7 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f2de3acb1bb3acd96136e412a2c26d3a258db62e",
+  "prompts": {},
+  "sessions": {
+    "s_8a26fb77c6ab2b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "161fd010-8200-4230-994a-8a3f4d4a0f46",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Prajwal Raj Basnet <44965674+Prajwalrajbasnet@users.noreply.github.com>"
+    }
+  }
+}
