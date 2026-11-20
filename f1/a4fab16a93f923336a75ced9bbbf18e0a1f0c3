@@ -1,0 +1,27 @@
+README.md
+  s_8a26fb77c6ab2b::t_0d2c78887755c0 27
+.claude-plugin/plugin.json
+  s_8a26fb77c6ab2b::t_0d2c78887755c0 3
+skills/pr-digest/SKILL.md
+  s_8a26fb77c6ab2b::t_a8a92a132bd7ac 1-279
+skills/pr-digest/references/example.md
+  s_8a26fb77c6ab2b::t_a43a969b8990b1 1-208
+skills/pr-digest/references/detection.md
+  s_8a26fb77c6ab2b::t_5e806688aaec90 1-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f1a4fab16a93f923336a75ced9bbbf18e0a1f0c3",
+  "prompts": {},
+  "sessions": {
+    "s_8a26fb77c6ab2b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "161fd010-8200-4230-994a-8a3f4d4a0f46",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Prajwal Raj Basnet <44965674+Prajwalrajbasnet@users.noreply.github.com>"
+    }
+  }
+}
