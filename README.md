@@ -25,6 +25,7 @@ Update later with `/plugin marketplace update beprajwal`.
 | Skill | Description |
 | ----- | ----------- |
 | [`pr-digest`](skills/pr-digest/SKILL.md) | Reviewer-friendly GitHub-markdown PR description for backend services & workers: API/payload diffs, Mermaid ERD schema changes, event changes, behavior changes, review focus, change tree. |
+| [`tldr`](skills/tldr/SKILL.md) | No-fluff punchlines and compact charts that preserve decisive facts, caveats, and uncertainty across large batches of information. |
 
 ## Layout
 
